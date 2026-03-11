@@ -12,5 +12,6 @@ class ProductManager:
         for product in self.products:
             print(f"{product['name']} - ${product['price']}")
 # Calculates the discounted price given an original price and discount percentage   
+#ruuning one more example
     def calculateDiscount(self, price, discount):
         return price - (price * discount / 100)
